@@ -69,8 +69,8 @@ subprojects {
                 changelogType = 'markdown'
                 changelog = changelogFile
                 addGameVersion project.minecraft_version
-                addGameVersion 1.19
-                addGameVersion 1.19.1
+                addGameVersion '1.19'
+                addGameVersion '1.19.1'
                 addGameVersion project.name
                 mainArtifact(isForge ? jar : remapJar)
                 relations {
